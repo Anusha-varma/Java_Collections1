@@ -1,14 +1,31 @@
-package org.example;
+package org.example.PhoneManager;
 
-public class Phone{
+public class Phone {
     int id;
     String name;
     String brand;
     int Camera_pixels;
     double price;
     String date;
-    Phone (){} Phone(int id, String name, String brand, int Camera_pixels, double price) { this.id = id; this.name = name; this.brand = brand; this.Camera_pixels = Camera_pixels; this.price = price; }
-    Phone(int id, String name, String brand, int Camera_pixels, double price, String date) { this.id = id; this.name = name; this.brand = brand; this.Camera_pixels = Camera_pixels; this.price = price; this.date = date; }
+
+    Phone() {}
+
+    Phone(int id, String name, String brand, int Camera_pixels, double price) {
+        this.id = id;
+        this.name = name;
+        this.brand = brand;
+        this.Camera_pixels = Camera_pixels;
+        this.price = price;
+    }
+
+    Phone(int id, String name, String brand, int Camera_pixels, double price, String date) {
+        this.id = id;
+        this.name = name;
+        this.brand = brand;
+        this.Camera_pixels = Camera_pixels;
+        this.price = price;
+        this.date = date;
+    }
 
     public int getId() {
         return id;

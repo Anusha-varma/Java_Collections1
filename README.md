@@ -12,10 +12,11 @@ Java/
 │       └── java/
 │           └── org/
 │               └── example/
-│                   ├── Main.java
-│                   ├── Phone.java
-│                   ├── PhoneManagerList.java
-│                   └── PhoneManagerMap.java
+│                   └── PhoneManager/
+│                       ├── Main.java
+│                       ├── Phone.java
+│                       ├── PhoneManagerList.java
+│                       └── PhoneManagerMap.java
 └── target/
 ```
 
@@ -28,7 +29,7 @@ Java/
 2. **Using Command Line:**
    ```bash
    cd target/classes
-   java org.example.Main
+   java org.example.PhoneManager.Main
    ```
 
 ## Output
